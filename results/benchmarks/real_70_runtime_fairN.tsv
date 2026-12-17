@@ -1,0 +1,631 @@
+gene	trait	method	source	N_eff	runtime_sec	r_mod_sec	runtime_sec_original	runtime_N_total
+ABO	T2D	ColocBoost	fairN_rerun	193440.04269590368	53.536		143.167	53.004
+ABO	T2D	HyPrColoc	fairN_rerun	193440.04269590368	0.350000000000009		1.828	
+ABO	T2D	PlexColoc_marginal	fairN_rerun	193440.04269590368	0.06699736788868904		0.1312537901103496	
+ABO	T2D	PlexColoc_v1.1_full	fairN_rerun	193440.04269590368	44.128910233736036	43.696	81.54008053767681	
+ABO	T2D	coloc_abf_pav_del	fairN_rerun	193440.04269590368	0.0659999999999954		0.250999999999991	
+ABO	T2D	coloc_abf_raw	fairN_rerun	193440.04269590368	0.113		0.377000000000002	
+ABO	T2D	coloc_susie_pav_del	fairN_rerun	193440.04269590368	15.076		34.805	
+ABO	T2D	coloc_susie_raw	fairN_rerun	193440.04269590368	17.368		48.106	
+ABO	T2D	sign_blind_mvbf	fairN_rerun	193440.04269590368	0.007044866681098938		0.0190928466618061	
+ACE	Triglycerides	ColocBoost	original_quantitative		74.683		74.683	
+ACE	Triglycerides	HyPrColoc	original_quantitative		0.458		0.458	
+ACE	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.10066691786050797		0.1259442530572414	
+ACE	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		17.876525667458772	16.915	18.103511505723	
+ACE	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0769999999999982		0.0769999999999982	
+ACE	Triglycerides	coloc_abf_raw	original_quantitative		0.529999999999999		0.529999999999999	
+ACE	Triglycerides	coloc_susie_pav_del	original_quantitative		7.127		7.127	
+ACE	Triglycerides	coloc_susie_raw	original_quantitative		12.684		12.684	
+ACE	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.011978920549154282		0.0165830366313457	
+ACP1	Triglycerides	ColocBoost	original_quantitative		27.592		27.592	
+ACP1	Triglycerides	HyPrColoc	original_quantitative		0.854000000000001		0.854000000000001	
+ACP1	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.10759139433503151		0.1439697183668613	
+ACP1	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		43.41919796934724	42.476	44.86707605442405	
+ACP1	Triglycerides	coloc_abf_pav_del	original_quantitative		0.149999999999999		0.149999999999999	
+ACP1	Triglycerides	coloc_abf_raw	original_quantitative		0.260999999999999		0.260999999999999	
+ACP1	Triglycerides	coloc_susie_pav_del	original_quantitative		13.384		13.384	
+ACP1	Triglycerides	coloc_susie_raw	original_quantitative		19.468		19.468	
+ACP1	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.005482662469148636		0.0082048848271369	
+ADAMTS13	LDL_C	ColocBoost	original_quantitative		128.422		128.422	
+ADAMTS13	LDL_C	HyPrColoc	original_quantitative		1.892		1.892	
+ADAMTS13	LDL_C	PlexColoc_marginal	rescore_saved_components		0.07135361805558205		0.1328852958977222	
+ADAMTS13	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		131.1436343703866	128.052	133.33618111428618	
+ADAMTS13	LDL_C	coloc_abf_pav_del	original_quantitative		0.225000000000009		0.225000000000009	
+ADAMTS13	LDL_C	coloc_abf_raw	original_quantitative		0.292000000000002		0.292000000000002	
+ADAMTS13	LDL_C	coloc_susie_pav_del	original_quantitative		47.225		47.225	
+ADAMTS13	LDL_C	coloc_susie_raw	original_quantitative		50.589		50.589	
+ADAMTS13	LDL_C	sign_blind_mvbf	rescore_saved_components		0.018355965614318848		0.0255309343338012	
+AGER	COPD	ColocBoost	fairN_rerun	91172.20051337926	130.719		416.071	125.439
+AGER	COPD	HyPrColoc	fairN_rerun	91172.20051337926	0.973000000000001		1.123	
+AGER	COPD	PlexColoc_marginal	fairN_rerun	91172.20051337926	0.25370100885629654		0.312886469066143	
+AGER	COPD	PlexColoc_v1.1_full	fairN_rerun	91172.20051337926	196.606884326458	195.502	504.6544995813668	
+AGER	COPD	coloc_abf_pav_del	fairN_rerun	91172.20051337926	0.298000000000002		0.342999999999961	
+AGER	COPD	coloc_abf_raw	fairN_rerun	91172.20051337926	0.222000000000001		0.478999999999999	
+AGER	COPD	coloc_susie_pav_del	fairN_rerun	91172.20051337926	83.981		127.909	
+AGER	COPD	coloc_susie_raw	fairN_rerun	91172.20051337926	123.03		198.486	
+AGER	COPD	sign_blind_mvbf	fairN_rerun	91172.20051337926	0.01276644691824913		0.0359789989888668	
+AKR1C4	Triglycerides	ColocBoost	original_quantitative		130.178		130.178	
+AKR1C4	Triglycerides	HyPrColoc	original_quantitative		1.253		1.253	
+AKR1C4	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.20185435190796852		0.2225357964634895	
+AKR1C4	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		173.39814719811082	173.03	173.90479973211885	
+AKR1C4	Triglycerides	coloc_abf_pav_del	original_quantitative		0.306999999999988		0.306999999999988	
+AKR1C4	Triglycerides	coloc_abf_raw	original_quantitative		0.203000000000031		0.203000000000031	
+AKR1C4	Triglycerides	coloc_susie_pav_del	original_quantitative		42.171		42.171	
+AKR1C4	Triglycerides	coloc_susie_raw	original_quantitative		40.327		40.327	
+AKR1C4	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.00939822569489479		0.0266558602452278	
+ANGPTL3	Triglycerides	ColocBoost	original_quantitative		88.881		88.881	
+ANGPTL3	Triglycerides	HyPrColoc	original_quantitative		1.416		1.416	
+ANGPTL3	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.0718960389494896		0.1511736661195755	
+ANGPTL3	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		85.05893065541983	84.06	87.39252437412739	
+ANGPTL3	Triglycerides	coloc_abf_pav_del	original_quantitative		0.180999999999983		0.180999999999983	
+ANGPTL3	Triglycerides	coloc_abf_raw	original_quantitative		0.230999999999995		0.230999999999995	
+ANGPTL3	Triglycerides	coloc_susie_pav_del	original_quantitative		11.526		11.526	
+ANGPTL3	Triglycerides	coloc_susie_raw	original_quantitative		18.225		18.225	
+ANGPTL3	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.006052535027265549		0.0239128656685352	
+ANGPTL4	Triglycerides	ColocBoost	original_quantitative		30.931		30.931	
+ANGPTL4	Triglycerides	HyPrColoc	original_quantitative		1.44300000000001		1.44300000000001	
+ANGPTL4	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.1286756619811058		0.238339751958847	
+ANGPTL4	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		62.27009397423267	61.281	63.38078723153472	
+ANGPTL4	Triglycerides	coloc_abf_pav_del	original_quantitative		0.259000000000071		0.259000000000071	
+ANGPTL4	Triglycerides	coloc_abf_raw	original_quantitative		0.34899999999999		0.34899999999999	
+ANGPTL4	Triglycerides	coloc_susie_pav_del	original_quantitative		31.032		31.032	
+ANGPTL4	Triglycerides	coloc_susie_raw	original_quantitative		29.35		29.35	
+ANGPTL4	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.006057519465684891		0.0243567638099193	
+APOE	LDL_C	ColocBoost	original_quantitative		231.399		231.399	
+APOE	LDL_C	HyPrColoc	original_quantitative		1.70999999999998		1.70999999999998	
+APOE	LDL_C	PlexColoc_marginal	rescore_saved_components		0.12117162346839905		0.2259689345955848	
+APOE	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		81.76764130300283	80.211	86.03472326776385	
+APOE	LDL_C	coloc_abf_pav_del	original_quantitative		0.242000000000076		0.242000000000076	
+APOE	LDL_C	coloc_abf_raw	original_quantitative		0.269999999999982		0.269999999999982	
+APOE	LDL_C	coloc_susie_pav_del	original_quantitative		34.451		34.451	
+APOE	LDL_C	coloc_susie_raw	original_quantitative		36.053		36.053	
+APOE	LDL_C	sign_blind_mvbf	rescore_saved_components		0.018758773803710938		0.0213494300842285	
+APOH	LDL_C	ColocBoost	original_quantitative		205.822		205.822	
+APOH	LDL_C	HyPrColoc	original_quantitative		1.35999999999999		1.35999999999999	
+APOH	LDL_C	PlexColoc_marginal	rescore_saved_components		0.1713709607720375		0.2744776979088783	
+APOH	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		113.08060465049743	112.327	114.1894960295856	
+APOH	LDL_C	coloc_abf_pav_del	original_quantitative		0.196000000000026		0.196000000000026	
+APOH	LDL_C	coloc_abf_raw	original_quantitative		0.361999999999966		0.361999999999966	
+APOH	LDL_C	coloc_susie_pav_del	original_quantitative		20.3730000000001		20.3730000000001	
+APOH	LDL_C	coloc_susie_raw	original_quantitative		41.578		41.578	
+APOH	LDL_C	sign_blind_mvbf	rescore_saved_components		0.007405504584312439		0.0197707340121269	
+ASGR1	LDL_C	ColocBoost	original_quantitative		61.857		61.857	
+ASGR1	LDL_C	HyPrColoc	original_quantitative		1.09699999999998		1.09699999999998	
+ASGR1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.12771091982722282		0.1714330241084098	
+ASGR1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		67.41857000231742	66.615	69.01240649238228	
+ASGR1	LDL_C	coloc_abf_pav_del	original_quantitative		0.238999999999919		0.238999999999919	
+ASGR1	LDL_C	coloc_abf_raw	original_quantitative		0.272999999999911		0.272999999999911	
+ASGR1	LDL_C	coloc_susie_pav_del	original_quantitative		28.2149999999999		28.2149999999999	
+ASGR1	LDL_C	coloc_susie_raw	original_quantitative		24.6199999999999		24.6199999999999	
+ASGR1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.005921661853790283		0.0181094482541084	
+CA6	Triglycerides	ColocBoost	original_quantitative		76.646		76.646	
+CA6	Triglycerides	HyPrColoc	original_quantitative		1.21700000000004		1.21700000000004	
+CA6	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.13010014221072197		0.1526632867753505	
+CA6	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		45.733751306772334	45.0540000000001	46.8281739936174	
+CA6	Triglycerides	coloc_abf_pav_del	original_quantitative		0.164000000000101		0.164000000000101	
+CA6	Triglycerides	coloc_abf_raw	original_quantitative		0.26400000000001		0.26400000000001	
+CA6	Triglycerides	coloc_susie_pav_del	original_quantitative		15.143		15.143	
+CA6	Triglycerides	coloc_susie_raw	original_quantitative		20.164		20.164	
+CA6	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.005975976586341858		0.0115369632840156	
+CDCP1	IPF	ColocBoost	fairN_rerun	10741.361357617292	23.603		96.574	28.07
+CDCP1	IPF	HyPrColoc	fairN_rerun	10741.361357617292	0.0810000000000031		0.975999999999999	
+CDCP1	IPF	PlexColoc_marginal	fairN_rerun	10741.361357617292	0.05448712408542633		0.1311590857803821	
+CDCP1	IPF	PlexColoc_v1.1_full	fairN_rerun	10741.361357617292	21.15514748811722	20.62	45.380963042020795	
+CDCP1	IPF	coloc_abf_pav_del	fairN_rerun	10741.361357617292	0.0640000000000001		0.163000000000011	
+CDCP1	IPF	coloc_abf_raw	fairN_rerun	10741.361357617292	0.0700000000000003		0.382000000000062	
+CDCP1	IPF	coloc_susie_pav_del	fairN_rerun	10741.361357617292	6.181		11.7070000000001	
+CDCP1	IPF	coloc_susie_raw	fairN_rerun	10741.361357617292	7.749		21.279	
+CDCP1	IPF	sign_blind_mvbf	fairN_rerun	10741.361357617292	0.006079297512769699		0.0257643572986125	
+CDH6	Aortic_Dissection	ColocBoost	fairN_rerun	4588.605424593327	0.0769999999999982		0.209000000000003	0.0619999999999976
+CDH6	Aortic_Dissection	HyPrColoc	fairN_rerun	4588.605424593327	0.106999999999999		1.37200000000001	
+CDH6	Aortic_Dissection	PlexColoc_marginal	fairN_rerun	4588.605424593327	0.1554185226559639		0.2382063381373882	
+CDH6	Aortic_Dissection	PlexColoc_v1.1_full	fairN_rerun	4588.605424593327	21.342063558757307	20.946	57.051399700552224	
+CDH6	Aortic_Dissection	coloc_abf_pav_del	fairN_rerun	4588.605424593327	0.0660000000000025		0.190999999999917	
+CDH6	Aortic_Dissection	coloc_abf_raw	fairN_rerun	4588.605424593327	0.0889999999999986		0.173999999999978	
+CDH6	Aortic_Dissection	coloc_susie_pav_del	fairN_rerun	4588.605424593327	7.832		15.409	
+CDH6	Aortic_Dissection	coloc_susie_raw	fairN_rerun	4588.605424593327	9.636		18.616	
+CDH6	Aortic_Dissection	sign_blind_mvbf	fairN_rerun	4588.605424593327	0.006151501089334488		0.0246240645647048	
+COMT	LDL_C	ColocBoost	original_quantitative		90.634		90.634	
+COMT	LDL_C	HyPrColoc	original_quantitative		0.846000000000004		0.846000000000004	
+COMT	LDL_C	PlexColoc_marginal	rescore_saved_components		0.12632885575294495		0.2274134159088134	
+COMT	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		119.58645463225245	119.122	119.98026064646244	
+COMT	LDL_C	coloc_abf_pav_del	original_quantitative		0.114000000000033		0.114000000000033	
+COMT	LDL_C	coloc_abf_raw	original_quantitative		0.273000000000025		0.273000000000025	
+COMT	LDL_C	coloc_susie_pav_del	original_quantitative		21.0999999999999		21.0999999999999	
+COMT	LDL_C	coloc_susie_raw	original_quantitative		20.292		20.292	
+COMT	LDL_C	sign_blind_mvbf	rescore_saved_components		0.015219684690237045		0.0185536295175552	
+CXCL12	AAA	ColocBoost	fairN_rerun	151416.12986435954	13.257		74.964	10.446
+CXCL12	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.236000000000004		1.65300000000002	
+CXCL12	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.10576945543289185		0.2058627791702747	
+CXCL12	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	56.45558689162135	55.5	86.25250043544173	
+CXCL12	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.0859999999999985		0.225000000000023	
+CXCL12	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.106999999999999		0.323999999999955	
+CXCL12	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	11.573		23.622	
+CXCL12	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	15.083		30.6840000000001	
+CXCL12	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.007478039711713791		0.0255369916558265	
+CXCL16	T2D	ColocBoost	fairN_rerun	193440.04269590368	47.361		122.29	50.946
+CXCL16	T2D	HyPrColoc	fairN_rerun	193440.04269590368	0.0679999999999978		0.97399999999999	
+CXCL16	T2D	PlexColoc_marginal	fairN_rerun	193440.04269590368	0.062418133020401		0.2300949841737747	
+CXCL16	T2D	PlexColoc_v1.1_full	fairN_rerun	193440.04269590368	31.71622373980284	31.132	53.107363138228656	
+CXCL16	T2D	coloc_abf_pav_del	fairN_rerun	193440.04269590368	0.092000000000013		0.185999999999922	
+CXCL16	T2D	coloc_abf_raw	fairN_rerun	193440.04269590368	0.0990000000000038		0.278999999999996	
+CXCL16	T2D	coloc_susie_pav_del	fairN_rerun	193440.04269590368	6.46799999999999		12.6419999999999	
+CXCL16	T2D	coloc_susie_raw	fairN_rerun	193440.04269590368	8.56800000000001		18.9680000000001	
+CXCL16	T2D	sign_blind_mvbf	fairN_rerun	193440.04269590368	0.006032437086105347		0.0241636075079441	
+ECM1	AAA	ColocBoost	fairN_rerun	151416.12986435954	32.743		101.742	32.328
+ECM1	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.0349999999999966		2.49900000000002	
+ECM1	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.06978816539049149		0.1696234457194805	
+ECM1	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	11.176830226123332	10.639	22.36177533596754	
+ECM1	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.0440000000000111		0.126999999999953	
+ECM1	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.0570000000000164		0.922000000000025	
+ECM1	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	3.32700000000003		8.09100000000001	
+ECM1	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	4.64500000000001		11.795	
+ECM1	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.007287301123142242		0.0231638178229331	
+ENTPD6	LDL_C	ColocBoost	original_quantitative		74.869		74.869	
+ENTPD6	LDL_C	HyPrColoc	original_quantitative		1.08900000000006		1.08900000000006	
+ENTPD6	LDL_C	PlexColoc_marginal	rescore_saved_components		0.12220865860581398		0.2299054451286792	
+ENTPD6	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		43.09695445173979	42.819	43.71733636954427	
+ENTPD6	LDL_C	coloc_abf_pav_del	original_quantitative		0.182000000000016		0.182000000000016	
+ENTPD6	LDL_C	coloc_abf_raw	original_quantitative		0.185000000000173		0.185000000000173	
+ENTPD6	LDL_C	coloc_susie_pav_del	original_quantitative		21.4690000000001		21.4690000000001	
+ENTPD6	LDL_C	coloc_susie_raw	original_quantitative		27.3680000000002		27.3680000000002	
+ENTPD6	LDL_C	sign_blind_mvbf	rescore_saved_components		0.006046239286661148		0.0182224661111831	
+EPHA1	LDL_C	ColocBoost	original_quantitative		16.521		16.521	
+EPHA1	LDL_C	HyPrColoc	original_quantitative		0.281999999999925		0.281999999999925	
+EPHA1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.024051614105701447		0.0634800940752029	
+EPHA1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		5.62236445158737	5.56000000000017	5.767675978541544	
+EPHA1	LDL_C	coloc_abf_pav_del	original_quantitative		0.0740000000000691		0.0740000000000691	
+EPHA1	LDL_C	coloc_abf_raw	original_quantitative		0.321999999999889		0.321999999999889	
+EPHA1	LDL_C	coloc_susie_pav_del	original_quantitative		2.72899999999981		2.72899999999981	
+EPHA1	LDL_C	coloc_susie_raw	original_quantitative		4.4369999999999		4.4369999999999	
+EPHA1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.0032840967178344727		0.0063620656728744	
+F11	AAA	ColocBoost	fairN_rerun	151416.12986435954	56.335		131.246	40.73
+F11	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.0490000000000066		1.43200000000002	
+F11	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.09436116740107536		0.0962773375213146	
+F11	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	19.982146556526423	19.46	15.742722720563311	
+F11	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.134999999999991		0.0919999999998709	
+F11	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.0810000000000173		0.174999999999955	
+F11	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	6.46200000000002		6.00599999999986	
+F11	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	7.33200000000002		9.31099999999992	
+F11	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.01868531107902527		0.0083660744130611	
+FCRL1	LDL_C	ColocBoost	original_quantitative		100.066		100.066	
+FCRL1	LDL_C	HyPrColoc	original_quantitative		1.70499999999993		1.70499999999993	
+FCRL1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.1321329101920128		0.106619443744421	
+FCRL1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		50.53750637769689	49.5999999999999	50.53209590762844	
+FCRL1	LDL_C	coloc_abf_pav_del	original_quantitative		0.0509999999999309		0.0509999999999309	
+FCRL1	LDL_C	coloc_abf_raw	original_quantitative		0.0760000000000218		0.0760000000000218	
+FCRL1	LDL_C	coloc_susie_pav_del	original_quantitative		9.52400000000011		9.52400000000011	
+FCRL1	LDL_C	coloc_susie_raw	original_quantitative		11.4459999999999		11.4459999999999	
+FCRL1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.006982550024986267		0.0116714686155319	
+FN1	LDL_C	ColocBoost	original_quantitative		124.42		124.42	
+FN1	LDL_C	HyPrColoc	original_quantitative		1.41099999999994		1.41099999999994	
+FN1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.18711451813578606		0.0896172225475311	
+FN1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		32.349984142124654	31.539	32.09898595058918	
+FN1	LDL_C	coloc_abf_pav_del	original_quantitative		0.0489999999999782		0.0489999999999782	
+FN1	LDL_C	coloc_abf_raw	original_quantitative		0.0650000000000546		0.0650000000000546	
+FN1	LDL_C	coloc_susie_pav_del	original_quantitative		9.63200000000006		9.63200000000006	
+FN1	LDL_C	coloc_susie_raw	original_quantitative		6.87800000000016		6.87800000000016	
+FN1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.012953530997037888		0.0055222697556018	
+GALNT2	Triglycerides	ColocBoost	original_quantitative		74.725		74.725	
+GALNT2	Triglycerides	HyPrColoc	original_quantitative		1.31499999999994		1.31499999999994	
+GALNT2	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.11931565403938293		0.077081847935915	
+GALNT2	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		44.68442926248898	43.7459999999999	44.76585719427457	
+GALNT2	Triglycerides	coloc_abf_pav_del	original_quantitative		0.171000000000049		0.171000000000049	
+GALNT2	Triglycerides	coloc_abf_raw	original_quantitative		0.173999999999978		0.173999999999978	
+GALNT2	Triglycerides	coloc_susie_pav_del	original_quantitative		23.9649999999999		23.9649999999999	
+GALNT2	Triglycerides	coloc_susie_raw	original_quantitative		27.733		27.733	
+GALNT2	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.013524822890758514		0.0057253576815128	
+GCLM	Triglycerides	ColocBoost	original_quantitative		11.551		11.551	
+GCLM	Triglycerides	HyPrColoc	original_quantitative		0.860000000000014		0.860000000000014	
+GCLM	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.1802484542131424		0.095196645706892	
+GCLM	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		28.623647366404633	27.8140000000001	28.45629417219768	
+GCLM	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0960000000000036		0.0960000000000036	
+GCLM	Triglycerides	coloc_abf_raw	original_quantitative		0.211000000000013		0.211000000000013	
+GCLM	Triglycerides	coloc_susie_pav_del	original_quantitative		11.107		11.107	
+GCLM	Triglycerides	coloc_susie_raw	original_quantitative		13.7019999999998		13.7019999999998	
+GCLM	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.005300242453813553		0.0117280967533588	
+HAVCR1	LDL_C	ColocBoost	original_quantitative		54.511		54.511	
+HAVCR1	LDL_C	HyPrColoc	original_quantitative		1.20900000000006		1.20900000000006	
+HAVCR1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.0827200710773468		0.0590985715389251	
+HAVCR1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		34.57728212940693	34.008	34.972618999511006	
+HAVCR1	LDL_C	coloc_abf_pav_del	original_quantitative		0.0769999999999982		0.0769999999999982	
+HAVCR1	LDL_C	coloc_abf_raw	original_quantitative		0.20900000000006		0.20900000000006	
+HAVCR1	LDL_C	coloc_susie_pav_del	original_quantitative		15.271		15.271	
+HAVCR1	LDL_C	coloc_susie_raw	original_quantitative		19.395		19.395	
+HAVCR1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.01300974190235138		0.0231722742319107	
+HAVCR2	LDL_C	ColocBoost	original_quantitative		62.3869999999999		62.3869999999999	
+HAVCR2	LDL_C	HyPrColoc	original_quantitative		1.46600000000001		1.46600000000001	
+HAVCR2	LDL_C	PlexColoc_marginal	rescore_saved_components		0.1322230063378811		0.2255020886659622	
+HAVCR2	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		46.953362564504246	44.0060000000001	49.2357487705947	
+HAVCR2	LDL_C	coloc_abf_pav_del	original_quantitative		0.102000000000089		0.102000000000089	
+HAVCR2	LDL_C	coloc_abf_raw	original_quantitative		0.260999999999967		0.260999999999967	
+HAVCR2	LDL_C	coloc_susie_pav_del	original_quantitative		25.4269999999999		25.4269999999999	
+HAVCR2	LDL_C	coloc_susie_raw	original_quantitative		26.6539999999998		26.6539999999998	
+HAVCR2	LDL_C	sign_blind_mvbf	rescore_saved_components		0.00599554181098938		0.0182208977639675	
+HBZ	IPF	ColocBoost	fairN_rerun	10741.361357617292	33.811		126.508	31.736
+HBZ	IPF	HyPrColoc	fairN_rerun	10741.361357617292	0.0570000000000164		1.46800000000007	
+HBZ	IPF	PlexColoc_marginal	fairN_rerun	10741.361357617292	0.12396148592233658		0.1403695903718471	
+HBZ	IPF	PlexColoc_v1.1_full	fairN_rerun	10741.361357617292	27.3208548399806	26.63	36.62838262066245	
+HBZ	IPF	coloc_abf_pav_del	fairN_rerun	10741.361357617292	0.049999999999983		0.0860000000000127	
+HBZ	IPF	coloc_abf_raw	fairN_rerun	10741.361357617292	0.118000000000023		0.891000000000076	
+HBZ	IPF	coloc_susie_pav_del	fairN_rerun	10741.361357617292	4.71099999999998		6.07099999999991	
+HBZ	IPF	coloc_susie_raw	fairN_rerun	10741.361357617292	6.48800000000003		10.0069999999998	
+HBZ	IPF	sign_blind_mvbf	fairN_rerun	10741.361357617292	0.01825413480401039		0.0229850895702838	
+HRG	T2D	ColocBoost	fairN_rerun	193440.04269590368	67.279		177.913	68.111
+HRG	T2D	HyPrColoc	fairN_rerun	193440.04269590368	0.102999999999994		1.15099999999995	
+HRG	T2D	PlexColoc_marginal	fairN_rerun	193440.04269590368	0.10824600234627724		0.2401669435203075	
+HRG	T2D	PlexColoc_v1.1_full	fairN_rerun	193440.04269590368	27.166822605073452	26.169	28.61420473715653	
+HRG	T2D	coloc_abf_pav_del	fairN_rerun	193440.04269590368	0.0490000000000066		0.245000000000118	
+HRG	T2D	coloc_abf_raw	fairN_rerun	193440.04269590368	0.0949999999999989		0.288000000000011	
+HRG	T2D	coloc_susie_pav_del	fairN_rerun	193440.04269590368	9.44600000000001		16.5229999999999	
+HRG	T2D	coloc_susie_raw	fairN_rerun	193440.04269590368	10.149		28.2379999999998	
+HRG	T2D	sign_blind_mvbf	fairN_rerun	193440.04269590368	0.00626271590590477		0.0248248539865016	
+IGF2R	LDL_C	ColocBoost	original_quantitative		116.354		116.354	
+IGF2R	LDL_C	HyPrColoc	original_quantitative		1.48599999999999		1.48599999999999	
+IGF2R	LDL_C	PlexColoc_marginal	rescore_saved_components		0.06593486666679382		0.1315082795917987	
+IGF2R	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		32.56964643320431	32.2259999999999	32.97932920253267	
+IGF2R	LDL_C	coloc_abf_pav_del	original_quantitative		0.132999999999811		0.132999999999811	
+IGF2R	LDL_C	coloc_abf_raw	original_quantitative		0.201000000000022		0.201000000000022	
+IGF2R	LDL_C	coloc_susie_pav_del	original_quantitative		16.489		16.489	
+IGF2R	LDL_C	coloc_susie_raw	original_quantitative		21.626		21.626	
+IGF2R	LDL_C	sign_blind_mvbf	rescore_saved_components		0.005367383360862732		0.01735595241189	
+IL1RN	AAA	ColocBoost	fairN_rerun	151416.12986435954	12.716		86.2650000000001	13.776
+IL1RN	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.0889999999999986		1.50099999999998	
+IL1RN	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.055524490773677826		0.1633516661822796	
+IL1RN	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	23.721806758344172	22.345	17.072157010495662	
+IL1RN	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.0720000000000027		0.118999999999915	
+IL1RN	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.0829999999999984		0.261999999999944	
+IL1RN	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	6.902		6.06899999999996	
+IL1RN	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	14.884		17.1110000000001	
+IL1RN	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.016858316957950592		0.0248610153794288	
+IL2RA	AAA	ColocBoost	fairN_rerun	151416.12986435954	45.869		148.931	57.429
+IL2RA	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.172999999999988		1.25599999999997	
+IL2RA	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.1592066027224064		0.2785342819988727	
+IL2RA	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	56.75655239796639	56.081	84.04151315641413	
+IL2RA	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.088000000000001		0.134999999999991	
+IL2RA	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.121000000000002		0.307000000000016	
+IL2RA	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	10.594		16.1789999999999	
+IL2RA	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	14.467		29.7090000000001	
+IL2RA	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.007667623460292816		0.0356835462152957	
+IL6R	AAA	ColocBoost	fairN_rerun	151416.12986435954	28.219		84.192	32.4
+IL6R	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.0420000000000016		0.664999999999964	
+IL6R	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.1219325140118599		0.2052892856299877	
+IL6R	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	16.713827978283167	16.151	25.984134144484898	
+IL6R	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.120999999999981		0.0799999999999272	
+IL6R	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.157000000000011		0.0670000000000073	
+IL6R	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	5.226		9.03700000000003	
+IL6R	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	6.96000000000001		4.25499999999988	
+IL6R	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.01017162948846817		0.0111149363219738	
+INHBC	Triglycerides	ColocBoost	original_quantitative		49.562		49.562	
+INHBC	Triglycerides	HyPrColoc	original_quantitative		0.444000000000074		0.444000000000074	
+INHBC	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.09686713293194771		0.1256172508001327	
+INHBC	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		17.356080237060986	16.7430000000002	17.609895094514094	
+INHBC	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0800000000001546		0.0800000000001546	
+INHBC	Triglycerides	coloc_abf_raw	original_quantitative		0.33400000000006		0.33400000000006	
+INHBC	Triglycerides	coloc_susie_pav_del	original_quantitative		3.40899999999988		3.40899999999988	
+INHBC	Triglycerides	coloc_susie_raw	original_quantitative		13.271		13.271	
+INHBC	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.011121481657028198		0.0171222388744354	
+ITIH1	LDL_C	ColocBoost	original_quantitative		72.1420000000001		72.1420000000001	
+ITIH1	LDL_C	HyPrColoc	original_quantitative		1.55999999999995		1.55999999999995	
+ITIH1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.10347488150000572		0.2026449926197528	
+ITIH1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		18.01718826457868	17.5650000000001	18.310025359094244	
+ITIH1	LDL_C	coloc_abf_pav_del	original_quantitative		0.0740000000000691		0.0740000000000691	
+ITIH1	LDL_C	coloc_abf_raw	original_quantitative		0.139999999999873		0.139999999999873	
+ITIH1	LDL_C	coloc_susie_pav_del	original_quantitative		4.65300000000002		4.65300000000002	
+ITIH1	LDL_C	coloc_susie_raw	original_quantitative		11.973		11.973	
+ITIH1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.018409281969070435		0.0142689645290374	
+ITIH3	LDL_C	ColocBoost	original_quantitative		55.795		55.795	
+ITIH3	LDL_C	HyPrColoc	original_quantitative		1.18599999999992		1.18599999999992	
+ITIH3	LDL_C	PlexColoc_marginal	rescore_saved_components		0.04949965327978134		0.1070754677057266	
+ITIH3	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		15.94972642686953	15.7619999999999	16.16847203475227	
+ITIH3	LDL_C	coloc_abf_pav_del	original_quantitative		0.0629999999998745		0.0629999999998745	
+ITIH3	LDL_C	coloc_abf_raw	original_quantitative		0.115000000000009		0.115000000000009	
+ITIH3	LDL_C	coloc_susie_pav_del	original_quantitative		4.73900000000003		4.73900000000003	
+ITIH3	LDL_C	coloc_susie_raw	original_quantitative		7.5809999999999		7.5809999999999	
+ITIH3	LDL_C	sign_blind_mvbf	rescore_saved_components		0.01199837401509285		0.0137724764645099	
+KLK10	COPD	ColocBoost	fairN_rerun	91172.20051337926	110.29		213.984	91.528
+KLK10	COPD	HyPrColoc	fairN_rerun	91172.20051337926	0.364000000000004		1.20399999999995	
+KLK10	COPD	PlexColoc_marginal	fairN_rerun	91172.20051337926	0.1626942902803421		0.2897891737520695	
+KLK10	COPD	PlexColoc_v1.1_full	fairN_rerun	91172.20051337926	44.39284440556168	43.349	49.720798005879026	
+KLK10	COPD	coloc_abf_pav_del	fairN_rerun	91172.20051337926	0.0689999999999955		0.132000000000062	
+KLK10	COPD	coloc_abf_raw	fairN_rerun	91172.20051337926	0.090999999999994		0.191000000000031	
+KLK10	COPD	coloc_susie_pav_del	fairN_rerun	91172.20051337926	10.748		18.0609999999999	
+KLK10	COPD	coloc_susie_raw	fairN_rerun	91172.20051337926	17.692		25.5249999999999	
+KLK10	COPD	sign_blind_mvbf	fairN_rerun	91172.20051337926	0.006722342222929001		0.0347612798213958	
+KLK12	Triglycerides	ColocBoost	original_quantitative		82.3030000000001		82.3030000000001	
+KLK12	Triglycerides	HyPrColoc	original_quantitative		1.25999999999999		1.25999999999999	
+KLK12	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.06245287135243416		0.1536101475358009	
+KLK12	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		40.22575279358039	39.9980000000001	40.57515512067089	
+KLK12	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0899999999999182		0.0899999999999182	
+KLK12	Triglycerides	coloc_abf_raw	original_quantitative		0.261999999999944		0.261999999999944	
+KLK12	Triglycerides	coloc_susie_pav_del	original_quantitative		12.6139999999998		12.6139999999998	
+KLK12	Triglycerides	coloc_susie_raw	original_quantitative		36.3039999999999		36.3039999999999	
+KLK12	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.015790201723575592		0.0246717855334281	
+LAYN	AAA	ColocBoost	fairN_rerun	151416.12986435954	7.25100000000001		32.2910000000001	9.37400000000002
+LAYN	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.046999999999997		0.982999999999947	
+LAYN	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.12703831121325493		0.2049118801951408	
+LAYN	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	11.992046135395766	11.563	22.572294160574774	
+LAYN	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.0570000000000164		0.144000000000005	
+LAYN	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.0570000000000164		0.218999999999824	
+LAYN	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	4.95999999999998		8.4369999999999	
+LAYN	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	5.30100000000002		12.3120000000001	
+LAYN	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.013004224747419357		0.023711260408163	
+LDLRAP1	LDL_C	ColocBoost	original_quantitative		10.004		10.004	
+LDLRAP1	LDL_C	HyPrColoc	original_quantitative		0.228999999999928		0.228999999999928	
+LDLRAP1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.08935734257102013		0.1792299933731556	
+LDLRAP1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		7.414116127282341	6.81899999999996	7.995295887678822	
+LDLRAP1	LDL_C	coloc_abf_pav_del	original_quantitative		0.0330000000001292		0.0330000000001292	
+LDLRAP1	LDL_C	coloc_abf_raw	original_quantitative		0.330000000000155		0.330000000000155	
+LDLRAP1	LDL_C	coloc_susie_pav_del	original_quantitative		0.901999999999816		0.901999999999816	
+LDLRAP1	LDL_C	coloc_susie_raw	original_quantitative		5.97700000000009		5.97700000000009	
+LDLRAP1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.007806789129972458		0.013600330799818	
+LILRB2	Triglycerides	ColocBoost	original_quantitative		193.203		193.203	
+LILRB2	Triglycerides	HyPrColoc	original_quantitative		1.22000000000003		1.22000000000003	
+LILRB2	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.1505829468369484		0.2635039687156677	
+LILRB2	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		32.6625592867731	29.9369999999999	34.90732211348404	
+LILRB2	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0579999999999927		0.0579999999999927	
+LILRB2	Triglycerides	coloc_abf_raw	original_quantitative		0.0799999999999272		0.0799999999999272	
+LILRB2	Triglycerides	coloc_susie_pav_del	original_quantitative		42.8100000000002		42.8100000000002	
+LILRB2	Triglycerides	coloc_susie_raw	original_quantitative		13.5439999999999		13.5439999999999	
+LILRB2	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.018484946340322495		0.0349220149219036	
+LILRB5	Triglycerides	ColocBoost	original_quantitative		133.482		133.482	
+LILRB5	Triglycerides	HyPrColoc	original_quantitative		1.2639999999999		1.2639999999999	
+LILRB5	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.16041208431124687		0.2769194729626179	
+LILRB5	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		34.67182840123793	31.9150000000002	37.38964323416373	
+LILRB5	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0570000000000164		0.0570000000000164	
+LILRB5	Triglycerides	coloc_abf_raw	original_quantitative		0.0950000000000273		0.0950000000000273	
+LILRB5	Triglycerides	coloc_susie_pav_del	original_quantitative		14.6319999999998		14.6319999999998	
+LILRB5	Triglycerides	coloc_susie_raw	original_quantitative		16.4779999999998		16.4779999999998	
+LILRB5	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.019081100821495056		0.0366029739379882	
+LRIG1	Triglycerides	ColocBoost	original_quantitative		71.7830000000001		71.7830000000001	
+LRIG1	Triglycerides	HyPrColoc	original_quantitative		0.990000000000009		0.990000000000009	
+LRIG1	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.1250922940671444		0.257886566221714	
+LRIG1	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		18.920059896230697	16.607	21.07128868547082	
+LRIG1	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0440000000000964		0.0440000000000964	
+LRIG1	Triglycerides	coloc_abf_raw	original_quantitative		0.0769999999999982		0.0769999999999982	
+LRIG1	Triglycerides	coloc_susie_pav_del	original_quantitative		11.03		11.03	
+LRIG1	Triglycerides	coloc_susie_raw	original_quantitative		7.85500000000002		7.85500000000002	
+LRIG1	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.01648198440670967		0.0373622998595237	
+LRPAP1	Triglycerides	ColocBoost	original_quantitative		159.684		159.684	
+LRPAP1	Triglycerides	HyPrColoc	original_quantitative		1.40300000000002		1.40300000000002	
+LRPAP1	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.16032081842422485		0.2872120440006256	
+LRPAP1	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		36.95801885205487	32.7179999999998	40.59015835601071	
+LRPAP1	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0539999999998599		0.0539999999998599	
+LRPAP1	Triglycerides	coloc_abf_raw	original_quantitative		0.0789999999999509		0.0789999999999509	
+LRPAP1	Triglycerides	coloc_susie_pav_del	original_quantitative		10.462		10.462	
+LRPAP1	Triglycerides	coloc_susie_raw	original_quantitative		12.5450000000001		12.5450000000001	
+LRPAP1	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.018375366926193237		0.0356889925897121	
+MBL2	LDL_C	ColocBoost	original_quantitative		99.5250000000001		99.5250000000001	
+MBL2	LDL_C	HyPrColoc	original_quantitative		1.12700000000018		1.12700000000018	
+MBL2	LDL_C	PlexColoc_marginal	rescore_saved_components		0.14447453990578651		0.2859307192265987	
+MBL2	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		22.70802481621514	20.1500000000001	24.68706768155108	
+MBL2	LDL_C	coloc_abf_pav_del	original_quantitative		0.0480000000000018		0.0480000000000018	
+MBL2	LDL_C	coloc_abf_raw	original_quantitative		0.0890000000001692		0.0890000000001692	
+MBL2	LDL_C	coloc_susie_pav_del	original_quantitative		7.06400000000008		7.06400000000008	
+MBL2	LDL_C	coloc_susie_raw	original_quantitative		8.64100000000008		8.64100000000008	
+MBL2	LDL_C	sign_blind_mvbf	rescore_saved_components		0.017065927386283875		0.0251104533672332	
+MMP9	COPD	ColocBoost	fairN_rerun	91172.20051337926	1.09		25.5790000000002	1.191
+MMP9	COPD	HyPrColoc	fairN_rerun	91172.20051337926	0.119		0.698000000000093	
+MMP9	COPD	PlexColoc_marginal	fairN_rerun	91172.20051337926	0.12229504063725471		0.2292748428881168	
+MMP9	COPD	PlexColoc_v1.1_full	fairN_rerun	91172.20051337926	24.032216209709645	23.774	16.445948647379975	
+MMP9	COPD	coloc_abf_pav_del	fairN_rerun	91172.20051337926	0.124000000000024		0.0459999999998217	
+MMP9	COPD	coloc_abf_raw	fairN_rerun	91172.20051337926	0.103000000000009		0.0709999999999127	
+MMP9	COPD	coloc_susie_pav_del	fairN_rerun	91172.20051337926	5.869		3.4559999999999	
+MMP9	COPD	coloc_susie_raw	fairN_rerun	91172.20051337926	11.165		5.24300000000017	
+MMP9	COPD	sign_blind_mvbf	fairN_rerun	91172.20051337926	0.013736147433519363		0.0239888988435268	
+MPO	LDL_C	ColocBoost	original_quantitative		97.857		97.857	
+MPO	LDL_C	HyPrColoc	original_quantitative		1.12100000000009		1.12100000000009	
+MPO	LDL_C	PlexColoc_marginal	rescore_saved_components		0.0612533837556839		0.1913248673081398	
+MPO	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		7.766868689417839	7.356	9.165366144239902	
+MPO	LDL_C	coloc_abf_pav_del	original_quantitative		0.0370000000000346		0.0370000000000346	
+MPO	LDL_C	coloc_abf_raw	original_quantitative		0.0740000000000691		0.0740000000000691	
+MPO	LDL_C	coloc_susie_pav_del	original_quantitative		2.154		2.154	
+MPO	LDL_C	coloc_susie_raw	original_quantitative		3.48000000000025		3.48000000000025	
+MPO	LDL_C	sign_blind_mvbf	rescore_saved_components		0.0050268471240997314		0.0232909582555294	
+MSR1	Triglycerides	ColocBoost	original_quantitative		104.207		104.207	
+MSR1	Triglycerides	HyPrColoc	original_quantitative		0.941000000000031		0.941000000000031	
+MSR1	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.14828946441411972		0.2803701683878898	
+MSR1	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		32.25727291950584	31.319	33.25571252951026	
+MSR1	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0570000000000164		0.0570000000000164	
+MSR1	Triglycerides	coloc_abf_raw	original_quantitative		0.0869999999999891		0.0869999999999891	
+MSR1	Triglycerides	coloc_susie_pav_del	original_quantitative		10.2909999999999		10.2909999999999	
+MSR1	Triglycerides	coloc_susie_raw	original_quantitative		10.701		10.701	
+MSR1	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.01918957754969597		0.0260207876563072	
+MST1	COPD	ColocBoost	fairN_rerun	91172.20051337926	19.434		40.6709999999998	16.096
+MST1	COPD	HyPrColoc	fairN_rerun	91172.20051337926	0.0420000000000016		0.297000000000025	
+MST1	COPD	PlexColoc_marginal	fairN_rerun	91172.20051337926	0.10228462517261505		0.1577952727675438	
+MST1	COPD	PlexColoc_v1.1_full	fairN_rerun	91172.20051337926	6.0658153249919415	5.096	4.765967240422924	
+MST1	COPD	coloc_abf_pav_del	fairN_rerun	91172.20051337926	0.0429999999999779		0.0339999999998781	
+MST1	COPD	coloc_abf_raw	fairN_rerun	91172.20051337926	0.0949999999999989		0.22199999999998	
+MST1	COPD	coloc_susie_pav_del	fairN_rerun	91172.20051337926	1.41699999999997		1.15100000000007	
+MST1	COPD	coloc_susie_raw	fairN_rerun	91172.20051337926	3.679		3.08200000000011	
+MST1	COPD	sign_blind_mvbf	fairN_rerun	91172.20051337926	0.012242436408996582		0.0226611867547035	
+NCAN	LDL_C	ColocBoost	original_quantitative		10.548		10.548	
+NCAN	LDL_C	HyPrColoc	original_quantitative		1.096		1.096	
+NCAN	LDL_C	PlexColoc_marginal	rescore_saved_components		0.09716479107737541		0.1918255239725113	
+NCAN	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		9.547444918841164	7.72900000000004	10.473657538831274	
+NCAN	LDL_C	coloc_abf_pav_del	original_quantitative		0.0490000000002056		0.0490000000002056	
+NCAN	LDL_C	coloc_abf_raw	original_quantitative		0.0699999999999363		0.0699999999999363	
+NCAN	LDL_C	coloc_susie_pav_del	original_quantitative		2.60100000000011		2.60100000000011	
+NCAN	LDL_C	coloc_susie_raw	original_quantitative		3.55699999999979		3.55699999999979	
+NCAN	LDL_C	sign_blind_mvbf	rescore_saved_components		0.011845003813505173		0.0234477221965789	
+NFKB1	AAA	ColocBoost	fairN_rerun	151416.12986435954	1.946		18.5039999999999	24.196
+NFKB1	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.228999999999985		0.330999999999904	
+NFKB1	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.07141168415546417		0.1201068758964538	
+NFKB1	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	23.945483157634737	23.885	9.879461313009411	
+NFKB1	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.0449999999999875		0.0359999999998308	
+NFKB1	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.0539999999999736		0.0509999999999309	
+NFKB1	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	5.23799999999997		3.20099999999979	
+NFKB1	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	6.547		4.26899999999978	
+NFKB1	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.005265098065137863		0.016918197274208	
+NOTCH3	AAA	ColocBoost	fairN_rerun	151416.12986435954	9.53200000000001		57.7910000000002	16.974
+NOTCH3	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.326999999999998		0.826000000000022	
+NOTCH3	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.15752245858311653		0.2048442550003528	
+NOTCH3	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	56.416072377383706	55.617	31.06723346877088	
+NOTCH3	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.146000000000001		0.0630000000001019	
+NOTCH3	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.139000000000003		0.0940000000000509	
+NOTCH3	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	14.222		9.55700000000002	
+NOTCH3	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	21.002		11.8109999999999	
+NOTCH3	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.007688961923122406		0.0195217281579971	
+PAM	T2D	ColocBoost	fairN_rerun	193440.04269590368	39.869		68.425	31.342
+PAM	T2D	HyPrColoc	fairN_rerun	193440.04269590368	0.0389999999999873		1.22299999999996	
+PAM	T2D	PlexColoc_marginal	fairN_rerun	193440.04269590368	0.08801325038075447		0.1901791021227836	
+PAM	T2D	PlexColoc_v1.1_full	fairN_rerun	193440.04269590368	14.951159818738699	14.462	7.482143904715716	
+PAM	T2D	coloc_abf_pav_del	fairN_rerun	193440.04269590368	0.0510000000000161		0.0339999999998781	
+PAM	T2D	coloc_abf_raw	fairN_rerun	193440.04269590368	0.0609999999999786		0.257000000000062	
+PAM	T2D	coloc_susie_pav_del	fairN_rerun	193440.04269590368	3.38900000000001		2.05400000000009	
+PAM	T2D	coloc_susie_raw	fairN_rerun	193440.04269590368	5.77099999999999		3.39700000000016	
+PAM	T2D	sign_blind_mvbf	fairN_rerun	193440.04269590368	0.004888527095317841		0.0231397412717342	
+PCSK9	LDL_C	ColocBoost	original_quantitative		137.553		137.553	
+PCSK9	LDL_C	HyPrColoc	original_quantitative		1.22799999999984		1.22799999999984	
+PCSK9	LDL_C	PlexColoc_marginal	rescore_saved_components		0.1605803705751896		0.2543784528970718	
+PCSK9	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		28.43450645107031	25.038	31.510747240781782	
+PCSK9	LDL_C	coloc_abf_pav_del	original_quantitative		0.0539999999999949		0.0539999999999949	
+PCSK9	LDL_C	coloc_abf_raw	original_quantitative		0.0649999999999977		0.0649999999999977	
+PCSK9	LDL_C	coloc_susie_pav_del	original_quantitative		9.755		9.755	
+PCSK9	LDL_C	coloc_susie_raw	original_quantitative		10.804		10.804	
+PCSK9	LDL_C	sign_blind_mvbf	rescore_saved_components		0.007772523909807205		0.0250984020531177	
+PDGFRA	AAA	ColocBoost	fairN_rerun	151416.12986435954	7.875		47.6320000000001	10.431
+PDGFRA	AAA	HyPrColoc	fairN_rerun	151416.12986435954	1.18699999999998		0.788000000000011	
+PDGFRA	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.02407044917345047		0.1194670163094997	
+PDGFRA	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	21.984940320700407	21.895	10.896779014110566	
+PDGFRA	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.039999999999992		0.032	
+PDGFRA	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.0559999999999832		0.032	
+PDGFRA	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	9.696		3.596	
+PDGFRA	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	7.27100000000002		3.561	
+PDGFRA	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.008635863661766052		0.0231613516807556	
+PLAU	AAA	ColocBoost	fairN_rerun	151416.12986435954	24.524		45.596	19.091
+PLAU	AAA	HyPrColoc	fairN_rerun	151416.12986435954	0.0790000000000077		0.326000000000022	
+PLAU	AAA	PlexColoc_marginal	fairN_rerun	151416.12986435954	0.10720958933234215		0.1787628829479217	
+PLAU	AAA	PlexColoc_v1.1_full	fairN_rerun	151416.12986435954	10.712334442734718	10.16	5.9263784170150755	
+PLAU	AAA	coloc_abf_pav_del	fairN_rerun	151416.12986435954	0.469999999999999		0.0350000000000001	
+PLAU	AAA	coloc_abf_raw	fairN_rerun	151416.12986435954	0.950000000000017		0.0550000000000006	
+PLAU	AAA	coloc_susie_pav_del	fairN_rerun	151416.12986435954	1.57000000000002		1.253	
+PLAU	AAA	coloc_susie_raw	fairN_rerun	151416.12986435954	4.74300000000002		3.365	
+PLAU	AAA	sign_blind_mvbf	fairN_rerun	151416.12986435954	0.004809755831956863		0.0134779587388038	
+PLAUR	LDL_C	ColocBoost	original_quantitative		34.8519999999999		34.8519999999999	
+PLAUR	LDL_C	HyPrColoc	original_quantitative		1.23099999999999		1.23099999999999	
+PLAUR	LDL_C	PlexColoc_marginal	rescore_saved_components		0.1892729066312313		0.2497039698064327	
+PLAUR	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		23.303273144334554	19.732	24.496067251235246	
+PLAUR	LDL_C	coloc_abf_pav_del	original_quantitative		0.0910000000000082		0.0910000000000082	
+PLAUR	LDL_C	coloc_abf_raw	original_quantitative		0.0580000000001064		0.0580000000001064	
+PLAUR	LDL_C	coloc_susie_pav_del	original_quantitative		8.57700000000011		8.57700000000011	
+PLAUR	LDL_C	coloc_susie_raw	original_quantitative		7.61900000000003		7.61900000000003	
+PLAUR	LDL_C	sign_blind_mvbf	rescore_saved_components		0.006882011890411377		0.0250540561974048	
+PLG	LDL_C	ColocBoost	original_quantitative		119.283		119.283	
+PLG	LDL_C	HyPrColoc	original_quantitative		0.794000000000096		0.794000000000096	
+PLG	LDL_C	PlexColoc_marginal	rescore_saved_components		0.11727599427103996		0.2407207787036895	
+PLG	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		34.249417554557326	32.557	37.41371464726329	
+PLG	LDL_C	coloc_abf_pav_del	original_quantitative		0.112999999999943		0.112999999999943	
+PLG	LDL_C	coloc_abf_raw	original_quantitative		0.0520000000000209		0.0520000000000209	
+PLG	LDL_C	coloc_susie_pav_del	original_quantitative		11.401		11.401	
+PLG	LDL_C	coloc_susie_raw	original_quantitative		8.77800000000002		8.77800000000002	
+PLG	LDL_C	sign_blind_mvbf	rescore_saved_components		0.006847705692052841		0.0188291110098361	
+PNLIPRP2	LDL_C	ColocBoost	original_quantitative		46.0630000000001		46.0630000000001	
+PNLIPRP2	LDL_C	HyPrColoc	original_quantitative		0.367999999999938		0.367999999999938	
+PNLIPRP2	LDL_C	PlexColoc_marginal	rescore_saved_components		0.0438167005777359		0.0762998536229133	
+PNLIPRP2	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		9.602682841092248	9.4369999999999	9.715609070926805	
+PNLIPRP2	LDL_C	coloc_abf_pav_del	original_quantitative		0.0410000000000537		0.0410000000000537	
+PNLIPRP2	LDL_C	coloc_abf_raw	original_quantitative		0.0480000000000018		0.0480000000000018	
+PNLIPRP2	LDL_C	coloc_susie_pav_del	original_quantitative		6.99199999999996		6.99199999999996	
+PNLIPRP2	LDL_C	coloc_susie_raw	original_quantitative		10.224		10.224	
+PNLIPRP2	LDL_C	sign_blind_mvbf	rescore_saved_components		0.004961088299751282		0.0069231763482093	
+PTGDS	LDL_C	ColocBoost	original_quantitative		6.38499999999999		6.38499999999999	
+PTGDS	LDL_C	HyPrColoc	original_quantitative		0.708000000000084		0.708000000000084	
+PTGDS	LDL_C	PlexColoc_marginal	rescore_saved_components		0.0557781346142292		0.0796598829329013	
+PTGDS	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		25.54558231088529	25.3430000000001	25.665047669440607	
+PTGDS	LDL_C	coloc_abf_pav_del	original_quantitative		0.0779999999999745		0.0779999999999745	
+PTGDS	LDL_C	coloc_abf_raw	original_quantitative		0.0880000000000791		0.0880000000000791	
+PTGDS	LDL_C	coloc_susie_pav_del	original_quantitative		6.61900000000003		6.61900000000003	
+PTGDS	LDL_C	coloc_susie_raw	original_quantitative		6.77700000000004		6.77700000000004	
+PTGDS	LDL_C	sign_blind_mvbf	rescore_saved_components		0.011385209858417511		0.0171415731310844	
+SERPINA1	COPD	ColocBoost	fairN_rerun	91172.20051337926	47.332		95.47	52.809
+SERPINA1	COPD	HyPrColoc	fairN_rerun	91172.20051337926	0.341000000000008		1.56900000000019	
+SERPINA1	COPD	PlexColoc_marginal	fairN_rerun	91172.20051337926	0.15555785223841667		0.2135092951357364	
+SERPINA1	COPD	PlexColoc_v1.1_full	fairN_rerun	91172.20051337926	59.181447075784206	57.613	96.61703902110457	
+SERPINA1	COPD	coloc_abf_pav_del	fairN_rerun	91172.20051337926	0.0739999999999981		0.149999999999977	
+SERPINA1	COPD	coloc_abf_raw	fairN_rerun	91172.20051337926	0.129999999999995		0.0729999999999791	
+SERPINA1	COPD	coloc_susie_pav_del	fairN_rerun	91172.20051337926	14.684		25.342	
+SERPINA1	COPD	coloc_susie_raw	fairN_rerun	91172.20051337926	16.872		9.471	
+SERPINA1	COPD	sign_blind_mvbf	fairN_rerun	91172.20051337926	0.019125457853078842		0.0254712030291557	
+SERPINB8	LDL_C	ColocBoost	original_quantitative		21.9379999999999		21.9379999999999	
+SERPINB8	LDL_C	HyPrColoc	original_quantitative		0.366999999999962		0.366999999999962	
+SERPINB8	LDL_C	PlexColoc_marginal	rescore_saved_components		0.06272557005286217		0.09794906899333	
+SERPINB8	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		32.51611758348346	32.287	32.64657871749997	
+SERPINB8	LDL_C	coloc_abf_pav_del	original_quantitative		0.0850000000000364		0.0850000000000364	
+SERPINB8	LDL_C	coloc_abf_raw	original_quantitative		0.15199999999993		0.15199999999993	
+SERPINB8	LDL_C	coloc_susie_pav_del	original_quantitative		11.5460000000001		11.5460000000001	
+SERPINB8	LDL_C	coloc_susie_raw	original_quantitative		10.606		10.606	
+SERPINB8	LDL_C	sign_blind_mvbf	rescore_saved_components		0.0066805630922317505		0.0174093469977378	
+SF3B4	Triglycerides	ColocBoost	original_quantitative		3.18200000000002		3.18200000000002	
+SF3B4	Triglycerides	HyPrColoc	original_quantitative		0.0950000000000273		0.0950000000000273	
+SF3B4	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.03741718456149101		0.106579452753067	
+SF3B4	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		5.128119008094022	4.93499999999995	5.143734802901695	
+SF3B4	Triglycerides	coloc_abf_pav_del	original_quantitative		0.107000000000085		0.107000000000085	
+SF3B4	Triglycerides	coloc_abf_raw	original_quantitative		0.106999999999971		0.106999999999971	
+SF3B4	Triglycerides	coloc_susie_pav_del	original_quantitative		1.43500000000006		1.43500000000006	
+SF3B4	Triglycerides	coloc_susie_raw	original_quantitative		1.5139999999999		1.5139999999999	
+SF3B4	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.010747849941253662		0.0095507055521011	
+SIRPA	Triglycerides	ColocBoost	original_quantitative		76.2670000000001		76.2670000000001	
+SIRPA	Triglycerides	HyPrColoc	original_quantitative		1.28899999999999		1.28899999999999	
+SIRPA	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.06620137020945549		0.11580366268754	
+SIRPA	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		44.94150331115713	44.7009999999999	45.229532557189366	
+SIRPA	Triglycerides	coloc_abf_pav_del	original_quantitative		0.0860000000000127		0.0860000000000127	
+SIRPA	Triglycerides	coloc_abf_raw	original_quantitative		0.0860000000000127		0.0860000000000127	
+SIRPA	Triglycerides	coloc_susie_pav_del	original_quantitative		11.1500000000001		11.1500000000001	
+SIRPA	Triglycerides	coloc_susie_raw	original_quantitative		13.404		13.404	
+SIRPA	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.01661497727036476		0.0238152481615543	
+SMPD1	Triglycerides	ColocBoost	original_quantitative		118.265		118.265	
+SMPD1	Triglycerides	HyPrColoc	original_quantitative		0.813000000000102		0.813000000000102	
+SMPD1	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.14190077036619186		0.2412686124444008	
+SMPD1	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		64.38238713881364	63.0459999999999	65.47861827155938	
+SMPD1	Triglycerides	coloc_abf_pav_del	original_quantitative		0.120999999999981		0.120999999999981	
+SMPD1	Triglycerides	coloc_abf_raw	original_quantitative		0.187999999999988		0.187999999999988	
+SMPD1	Triglycerides	coloc_susie_pav_del	original_quantitative		15.886		15.886	
+SMPD1	Triglycerides	coloc_susie_raw	original_quantitative		17.7980000000001		17.7980000000001	
+SMPD1	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.017816025763750076		0.025377795100212	
+SMPDL3A	LDL_C	ColocBoost	original_quantitative		64.693		64.693	
+SMPDL3A	LDL_C	HyPrColoc	original_quantitative		1.07500000000005		1.07500000000005	
+SMPDL3A	LDL_C	PlexColoc_marginal	rescore_saved_components		0.13308805972337723		0.2275710590183735	
+SMPDL3A	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		40.76196245858073	39.579	41.52426171684265	
+SMPDL3A	LDL_C	coloc_abf_pav_del	original_quantitative		0.10899999999998		0.10899999999998	
+SMPDL3A	LDL_C	coloc_abf_raw	original_quantitative		0.12700000000001		0.12700000000001	
+SMPDL3A	LDL_C	coloc_susie_pav_del	original_quantitative		16.919		16.919	
+SMPDL3A	LDL_C	coloc_susie_raw	original_quantitative		8.298		8.298	
+SMPDL3A	LDL_C	sign_blind_mvbf	rescore_saved_components		0.016520675271749496		0.0178258866071701	
+SORT1	LDL_C	ColocBoost	original_quantitative		52.48		52.48	
+SORT1	LDL_C	HyPrColoc	original_quantitative		1.11699999999996		1.11699999999996	
+SORT1	LDL_C	PlexColoc_marginal	rescore_saved_components		0.12119856104254723		0.1618306376039981	
+SORT1	LDL_C	PlexColoc_v1.1_full	rescore_saved_components		176.70820484861733	175.58	177.0650311279297	
+SORT1	LDL_C	coloc_abf_pav_del	original_quantitative		0.20999999999998		0.20999999999998	
+SORT1	LDL_C	coloc_abf_raw	original_quantitative		0.278999999999996		0.278999999999996	
+SORT1	LDL_C	coloc_susie_pav_del	original_quantitative		17.704		17.704	
+SORT1	LDL_C	coloc_susie_raw	original_quantitative		16.817		16.817	
+SORT1	LDL_C	sign_blind_mvbf	rescore_saved_components		0.012762252241373062		0.0175068117678165	
+SPP1	COPD	ColocBoost	fairN_rerun	91172.20051337926	12.64		50.031	14.942
+SPP1	COPD	HyPrColoc	fairN_rerun	91172.20051337926	0.203000000000003		0.812000000000126	
+SPP1	COPD	PlexColoc_marginal	fairN_rerun	91172.20051337926	0.14011762663722038		0.1791413612663746	
+SPP1	COPD	PlexColoc_v1.1_full	fairN_rerun	91172.20051337926	27.936297871887685	27.132	77.01762116226554	
+SPP1	COPD	coloc_abf_pav_del	fairN_rerun	91172.20051337926	0.0750000000000028		0.207999999999998	
+SPP1	COPD	coloc_abf_raw	fairN_rerun	91172.20051337926	0.088000000000001		0.210999999999999	
+SPP1	COPD	coloc_susie_pav_del	fairN_rerun	91172.20051337926	10.036		27.903	
+SPP1	COPD	coloc_susie_raw	fairN_rerun	91172.20051337926	10.035		24.819	
+SPP1	COPD	sign_blind_mvbf	fairN_rerun	91172.20051337926	0.007253926247358322		0.0247681848704814	
+TFPI	Triglycerides	ColocBoost	original_quantitative		11.019		11.019	
+TFPI	Triglycerides	HyPrColoc	original_quantitative		1.01199999999994		1.01199999999994	
+TFPI	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.13498785719275475		0.1524567529559135	
+TFPI	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		32.83734800314903	32.601	33.187532577872275	
+TFPI	Triglycerides	coloc_abf_pav_del	original_quantitative		0.128		0.128	
+TFPI	Triglycerides	coloc_abf_raw	original_quantitative		0.195		0.195	
+TFPI	Triglycerides	coloc_susie_pav_del	original_quantitative		12.775		12.775	
+TFPI	Triglycerides	coloc_susie_raw	original_quantitative		13.641		13.641	
+TFPI	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.0054168663918972015		0.0177980326116085	
+TMEM106A	Triglycerides	ColocBoost	original_quantitative		23.1900000000001		23.1900000000001	
+TMEM106A	Triglycerides	HyPrColoc	original_quantitative		0.279999999999973		0.279999999999973	
+TMEM106A	Triglycerides	PlexColoc_marginal	rescore_saved_components		0.08794703334569931		0.1286129280924797	
+TMEM106A	Triglycerides	PlexColoc_v1.1_full	rescore_saved_components		14.864592902630568	14.612	15.391878433793783	
+TMEM106A	Triglycerides	coloc_abf_pav_del	original_quantitative		0.125999999999998		0.125999999999998	
+TMEM106A	Triglycerides	coloc_abf_raw	original_quantitative		0.186999999999998		0.186999999999998	
+TMEM106A	Triglycerides	coloc_susie_pav_del	original_quantitative		2.964		2.964	
+TMEM106A	Triglycerides	coloc_susie_raw	original_quantitative		8.372		8.372	
+TMEM106A	Triglycerides	sign_blind_mvbf	rescore_saved_components		0.003976926207542419		0.0101059861481189	

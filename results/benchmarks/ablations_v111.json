@@ -1,0 +1,30 @@
+{
+  "multiplicity_adjust": {
+    "tp": 295,
+    "fp": 4,
+    "power": 73.75,
+    "fpr": 2.67,
+    "fdr": 1.34
+  },
+  "no_prior": {
+    "tp": 297,
+    "fp": 4,
+    "power": 74.25,
+    "fpr": 2.67,
+    "fdr": 1.33
+  },
+  "no_distinct": {
+    "tp": 296,
+    "fp": 23,
+    "power": 74.0,
+    "fpr": 15.33,
+    "fdr": 7.21
+  },
+  "fixed_scale": {
+    "tp": 298,
+    "fp": 4,
+    "power": 74.5,
+    "fpr": 2.67,
+    "fdr": 1.32
+  }
+}

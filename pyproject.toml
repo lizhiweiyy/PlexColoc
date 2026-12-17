@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "plexcoloc"
+version = "1.1.1"
+description = "Signed multi-layer molecular and GWAS colocalization with explicit null safeguards"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "openpyxl"]
+authors = [{name = "Zhiwei Li", email = "lizhiwei2@wmu.edu.cn"}]
+
+[project.urls]
+Homepage = "https://github.com/lizhiweiyy/PlexColoc"
+Repository = "https://github.com/lizhiweiyy/PlexColoc"
+
+[project.scripts]
+plexcoloc = "plexcoloc.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+plexcoloc = ["r/*.R"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
